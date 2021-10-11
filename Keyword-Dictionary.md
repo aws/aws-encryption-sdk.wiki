@@ -13,7 +13,7 @@ Indicates if a value is of a specific type, returning `true` if so.
 ## Examples
 ```dafny
 datatype AorB = A | B
-var example = A;
+var example := A;
 assert example.A?;
 ```
 ## Related

@@ -1,7 +1,7 @@
 # `::`
 Used to separate a quantifier from a definition.
 
-#### Related
+####### Related
 * [`exists`](#exists)
 * [`forall`](#forall)
 * [`map`](#map)

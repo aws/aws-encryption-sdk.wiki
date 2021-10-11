@@ -7,6 +7,18 @@ Used to separate a quantifier from a definition.
 * [`map`](#map)
 * [`set`](#set)
 
+# `?`
+Indicates if a value is of a specific type, returning `true` if so.
+
+## Examples
+```dafny
+datatype AorB = A | B;
+var example = A;
+assert example.A?
+```
+## Related
+* [`datatype`](#datatype)
+
 # `forall`
 `forall` evaluates an expression for each value provided.
 

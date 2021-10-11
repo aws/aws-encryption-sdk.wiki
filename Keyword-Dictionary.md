@@ -1,0 +1,31 @@
+# `::`
+Used to separate a quantifier from a definition.
+
+## Related
+* [`exists`](#exists)
+* [`forall`](#forall)
+* [`map`](#map)
+* [`set`](#set)
+
+# `forall`
+`forall` evaluates an expression for each value provided.
+
+## Examples
+## Related
+## Links
+* [Reference Manual](https://dafny-lang.github.io/dafny/DafnyRef/DafnyRef#sec-forall-statement)
+
+# `map`
+Defines a mapping (ie hashmap, dictionary, etc).
+
+## Examples
+## Related
+## Links
+* [Reference Manual](https://dafny-lang.github.io/dafny/DafnyRef/DafnyRef#sec-map-comprehension-expression)
+
+# `set`
+Defines a set.
+
+## Examples
+## Related
+## Links

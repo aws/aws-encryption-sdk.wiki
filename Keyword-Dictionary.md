@@ -8,7 +8,7 @@ Used in several contexts to separate bound variables from the body of the defini
 * [`set`](#set)
 
 # `?`
-Indicates if a value is of a specific type, returning `true` if so. `?` is as a quasi-optional indicator:
+`?` is as a quasi-optional indicator:
 * For datatypes, it can be used to determine if the datatype is a specific value type.
 * For classes and traits, it means the type can be the class/trait _or_ `null`. 
 

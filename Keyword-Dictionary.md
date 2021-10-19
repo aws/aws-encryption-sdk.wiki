@@ -1,3 +1,13 @@
+# `:-`
+The _elephant operator_. This is used as a short-circuiting exception/error/option operator.
+It indicates that the left side will have a value upon completion _or_ the operator will return
+from the current scope with an exception/error/failure state.
+
+In practice, this can be used much like an exception.
+
+## Links
+* [Reference Manual](https://dafny-lang.github.io/dafny/DafnyRef/DafnyRef#sec-update-failure)
+
 # `::`
 Used in several contexts to separate bound variables from the body of the definition.
 

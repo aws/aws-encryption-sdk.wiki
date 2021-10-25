@@ -1,9 +1,27 @@
 # `:-`
 The _elephant operator_. This is used as a short-circuiting exception/error/option operator.
 It indicates that the left side will have a value upon completion _or_ the operator will return
-from the current scope with an exception/error/failure state.
+from the current scope with an exception/error/failure state. This can be used with multiple returns as well.
+This operator will work as intended when the first of the multiple returns is a supporting type.
 
 In practice, this can be used much like an exception.
+
+```dafny
+method GetInt() returns (ret: Result<int, string>) {
+    // ...
+}
+
+method GetNumbers() returns (ret: Result<int, string>, y: float, z: string) {
+    // ...
+}
+
+method Caller() returns (result: Result<bool, string>) {
+    var intValue :- GetInt();
+    var intValue, floatValue, stringValue :- GetNumbers();
+    
+    return Success(intValue == floatValue);
+}
+```
 
 ## Links
 * [Reference Manual](https://dafny-lang.github.io/dafny/DafnyRef/DafnyRef#sec-update-failure)

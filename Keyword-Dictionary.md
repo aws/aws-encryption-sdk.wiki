@@ -35,6 +35,9 @@ Used in several contexts to separate bound variables from the body of the defini
 * [`map`](#map)
 * [`set`](#set)
 
+# `:opaque`
+Opaque is an attribute that can be attached to a function to indicate to the verifier to not try and peek inside, but rather take its specification at face value.
+
 # `?`
 `?` is as a quasi-optional indicator:
 * For datatypes, it can be used to determine if the datatype is a specific value type.

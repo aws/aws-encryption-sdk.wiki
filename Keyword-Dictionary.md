@@ -1,3 +1,23 @@
+# `->`
+Indicates a _total function_. The base form for a function type. It does not permit the functions to have `requires` or `reads` clauses as part of the function definition.
+
+## Related
+* [`-->`](#-->)
+* [`~>`](#~>)
+
+# Links
+* [AST Source](https://github.com/dafny-lang/dafny/blob/ebd37a868b74263f8e96a4762b11cb2a0b2298e2/Source/Dafny/AST/DafnyAst.cs#L2488-L2490)
+
+# `-->`
+Indicates a _partial function_. This is similar to a _total function_ but allows `requires` clauses as part of the function definition.
+
+## Related
+* [`->`](#->)
+* [`~>`](#~>)
+
+# Links
+* [AST Source](https://github.com/dafny-lang/dafny/blob/ebd37a868b74263f8e96a4762b11cb2a0b2298e2/Source/Dafny/AST/DafnyAst.cs#L2488-L2490)
+
 # `:-`
 The _elephant operator_. This is used as a short-circuiting exception/error/option operator.
 It indicates that the left side will have a value upon completion _or_ the operator will return
@@ -57,6 +77,16 @@ var cls2: C? := null;
 * [`class`](#class)
 * [`datatype`](#datatype)
 * [`trait`](#trait)
+
+# `~>`
+Indicates an _any function_. This is similar to the _total_ and _partial functions_ but allows both `requires` and `reads` clauses as part of the function definition.
+
+## Related
+* [`->`](#->)
+* [`-->`](#-->)
+
+# Links
+* [AST Source](https://github.com/dafny-lang/dafny/blob/ebd37a868b74263f8e96a4762b11cb2a0b2298e2/Source/Dafny/AST/DafnyAst.cs#L2488-L2490)
 
 # `datatype`
 Creates a new datatype. It is used to create enums and record/struct types and cannot be `null`.

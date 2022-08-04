@@ -1,6 +1,6 @@
 Using the AWS Encryption SDK for .NET requires additional setup on macOS.
 First, ensure [Homebrew](https://brew.sh/) is installed, as well as your desired .NET SDK (`brew install dotnet-sdk`).
-Then follow the instructions under either "Apple M1-based Macs" or "Intel-based Macs"
+Then follow the instructions under either [Apple M1-based Macs](#apple-m1-based-macs) or [Intel-based Macs](#intel-based-macs)
 according to the type of Mac you're running.
 
 If you're unsure which type of Mac you're running, run `uname -m` in a shell.

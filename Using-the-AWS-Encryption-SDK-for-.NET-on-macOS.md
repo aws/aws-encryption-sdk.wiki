@@ -5,7 +5,7 @@ according to the type of Mac you're running.
 
 If you're unsure which type of Mac you're running, run `uname -m` in a shell.
 This prints "arm64" if running on M1, or prints "x86_64" instead if running on Intel
-(or on M1 in x64 emulation mode / Rosetta).
+(or on M1 in x86-64 emulation mode / Rosetta).
 
 ## Apple M1-based Macs
 
@@ -14,16 +14,21 @@ If you run into issues, please first check the troubleshooting tips in that thre
 
 ### One-time setup
 
-In addition to the arm64-native Homebrew installation,
-you'll need to create an x64-native Homebrew installation as follows:
+First, install Rosetta (x86-64 emulation for M1-based Macs) if it's not already installed:
 ```bash
-$ arch x64_64 zsh
+$ /usr/sbin/softwareupdate --install-rosetta
+```
+
+In addition to the arm64-native Homebrew installation,
+create an x86-64-native Homebrew installation as follows:
+```bash
+$ arch x86_64 zsh
 $ cd /usr/local
 $ mkdir homebrew
 $ curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
 ```
 
-Next, install OpenSSL 1.1 for x64 and a x64-native .NET runtime:
+Next, install OpenSSL 1.1 for x86-64 and a x86-64-native .NET runtime:
 ```bash
 $ arch -x86_64 /usr/local/homebrew/bin/brew install openssl@1.1/lib
 
@@ -34,7 +39,7 @@ $ arch -x86_64 /usr/local/homebrew/bin/brew install dotnet-sdk
 ### Running your application
 
 When running a .NET application that uses the AWS Encryption SDK for .NET,
-you must include the OpenSSL directory in the dynamic linker path at runtime,
+include the OpenSSL directory in the dynamic linker path at runtime,
 and specify the `x64` architecture for `dotnet` commands:
 
 ```bash
@@ -54,7 +59,7 @@ $ brew install openssl@1.1
 ### Running your application
 
 When running a .NET application that uses the AWS Encryption SDK for .NET,
-you must include the OpenSSL directory in the dynamic linker path at runtime:
+include the OpenSSL directory in the dynamic linker path at runtime:
 
 ```bash
 $ export DYLD_LIBRARY_PATH="/usr/local/opt/openssl@1.1/lib"
@@ -74,10 +79,10 @@ Ensure that you set the `DYLD_LIBRARY_PATH` environment variable as instructed a
 
 ### Algorithm 'AesGcm' is not support on this platform
 
-If you are using an M1-based Mac and did not correctly install the x64-native .NET SDK/runtime, you may encounter an error that says one of the following:
+If you are using an M1-based Mac and did not correctly install the x86-64-native .NET SDK/runtime, you may encounter an error that says one of the following:
 
 > AES encrypt error: Algorithm 'AesGcm' is not supported on this platform.
 
 > AES decrypt error: Algorithm 'AesGcm' is not supported on this platform.
 
-Ensure that you install the x64-native .NET SDK/runtime as instructed above.
+Ensure that you install the x86-64-native .NET SDK/runtime as instructed above.

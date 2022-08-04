@@ -77,7 +77,7 @@ you may encounter an error that says:
 
 Ensure that you set the `DYLD_LIBRARY_PATH` environment variable as instructed above.
 
-### Algorithm 'AesGcm' is not support on this platform
+### Algorithm 'AesGcm' is not supported on this platform
 
 If you are using an M1-based Mac and did not correctly install the x86-64-native .NET SDK/runtime, you may encounter an error that says one of the following:
 

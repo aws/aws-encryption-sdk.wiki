@@ -48,7 +48,7 @@ $ arch -x86_64 /usr/local/homebrew/bin/brew install dotnet-sdk
 If for some reason you can't use `homebrew` to install the .NET SDK (for example, if you need to install an older version), you can download the `.pkg` file and install the .NET SDK manually like so:
 
 ```
-// Make sure to download the OSX x64 distribution 
+# Make sure to download the OSX x64 distribution 
 arch -x86_64 /usr/sbin/installer -pkg ~/Downloads/dotnet-runtime-VERSION-osx-x64.pkg -target / 
 ```
 

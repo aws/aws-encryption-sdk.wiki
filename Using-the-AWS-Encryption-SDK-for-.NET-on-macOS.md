@@ -28,12 +28,28 @@ $ mkdir homebrew
 $ curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
 ```
 
+If `zsh` doesn't work, try using bash:
+
+```
+$ arch x86_64 zsh
+$ curl -O https://github.com/Homebrew/brew/tarball/master
+$ cat master | tar xz --strip 1
+$ cd homebrew
+```
+
 Next, install OpenSSL 1.1 for x86-64 and a x86-64-native .NET runtime:
 ```bash
 $ arch -x86_64 /usr/local/homebrew/bin/brew install openssl@1.1/lib
 
 # This .NET SDK installation will coexist with the native installation, but in a separate directory
 $ arch -x86_64 /usr/local/homebrew/bin/brew install dotnet-sdk
+```
+
+If for some reason you can't use `homebrew` to install the .NET SDK (for example, if you need to install an older version), you can download the `.pkg` file and install the .NET SDK manually like so:
+
+```
+// Make sure to download the OSX x64 distribution 
+arch -x86_64 /usr/sbin/installer -pkg ~/Downloads/dotnet-runtime-VERSION-osx-x64.pkg -target / 
 ```
 
 ### Running your application

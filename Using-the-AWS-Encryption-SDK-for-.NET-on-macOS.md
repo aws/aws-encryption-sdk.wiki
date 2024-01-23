@@ -28,10 +28,10 @@ $ mkdir homebrew
 $ curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
 ```
 
-If `zsh` doesn't work, try using bash:
+If `zsh` doesn't work, try using `bash`:
 
 ```
-$ arch x86_64 zsh
+$ arch x86_64 bash
 $ curl -O https://github.com/Homebrew/brew/tarball/master
 $ cat master | tar xz --strip 1
 $ cd homebrew

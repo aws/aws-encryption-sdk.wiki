@@ -45,7 +45,7 @@ $ arch -x86_64 /usr/local/homebrew/bin/brew install openssl@1.1/lib
 $ arch -x86_64 /usr/local/homebrew/bin/brew install dotnet-sdk
 ```
 
-If for some reason you can't use `homebrew` to install the .NET SDK (for example, if you need to install an older version), you can download the `.pkg` file and install the .NET SDK manually like so:
+If for some reason you can't use `homebrew` to install the .NET SDK (for example, if you need to install an older version), you can download the `.pkg` file from [Microsoft](https://dotnet.microsoft.com/en-us/download) and install the .NET SDK manually like so:
 
 ```
 # Make sure to download the OSX x64 distribution 

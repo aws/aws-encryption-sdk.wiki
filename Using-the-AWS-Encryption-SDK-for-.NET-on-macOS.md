@@ -22,7 +22,7 @@ $ /usr/sbin/softwareupdate --install-rosetta
 In addition to the arm64-native Homebrew installation,
 create an x86-64-native Homebrew installation as follows:
 ```bash
-$ arch x86_64 zsh
+$ arch -x86_64 zsh
 $ cd /usr/local
 $ mkdir homebrew
 $ curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
@@ -31,7 +31,7 @@ $ curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C 
 If `zsh` doesn't work, try using `bash`:
 
 ```
-$ arch x86_64 bash
+$ arch -x86_64 bash
 $ curl -O https://github.com/Homebrew/brew/tarball/master
 $ cat master | tar xz --strip 1
 $ cd homebrew
